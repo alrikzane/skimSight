@@ -60,13 +60,13 @@ Hint: the amount of words per minute will be increased by 10 every 30 seconds.
 Small navigation panel is visible on all screens. "On reading screen, show navigation ONLY when PAUSED."
 
 Tools: 
-React native
-TypeScript
-Expo (Manage Workflow + Prebuild/CNG)
-Expo Router
-Zustand
-MMKV (react-native-mmkv) + WatermelonDB or Expo SQLite
-NativeWind
-React Native Reanimated + Gesture Handler
-React Hook Form + Zod
-Jest + React Native Testing Library (RNTL) + Maestro
+- React Native
+- TypeScript
+- Expo (Managed Workflow + Prebuild/CNG)
+- Expo Router
+- Zustand
+- MMKV (`react-native-mmkv`) + Expo SQLite
+- React Native `StyleSheet` (with centralized theme tokens)
+- React Native Reanimated + Gesture Handler
+- React Hook Form + Zod
+- Jest + React Native Testing Library (RNTL) + Maestro
